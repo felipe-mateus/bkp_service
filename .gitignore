@@ -1,0 +1,21 @@
+# Secrets — NEVER commit
+.env
+.env.enc
+secret.key
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+
+# PyInstaller artifacts
+build/
+dist/
+*.spec.bak
+
+# Binary installers
+*.msi
+
+# Logs and backup files generated at runtime
+*.log
+*.bak
+*.zip
